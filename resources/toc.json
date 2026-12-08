@@ -1,0 +1,1939 @@
+{
+  "title": "Jakarta EE Tutorial",
+  "version": "10",
+  "home": {
+    "kind": "page",
+    "title": "Jakarta EE Tutorial",
+    "path": "index.html",
+    "sections": [
+      {
+        "id": "_legal",
+        "title": "Legal"
+      },
+      {
+        "id": "_about_this_tutorial",
+        "title": "About this Tutorial"
+      },
+      {
+        "id": "_prerequisites",
+        "title": "Prerequisites"
+      },
+      {
+        "id": "_conventions",
+        "title": "Conventions"
+      },
+      {
+        "id": "_default_paths_and_file_names",
+        "title": "Default Paths and File Names"
+      }
+    ]
+  },
+  "entries": [
+    {
+      "kind": "group",
+      "title": "Introduction",
+      "children": [
+        {
+          "kind": "page",
+          "title": "Overview",
+          "path": "intro/overview/overview.html",
+          "sections": [
+            {
+              "id": "_jakarta_ee_10_platform_highlights",
+              "title": "Jakarta EE 10 Platform Highlights"
+            },
+            {
+              "id": "_what_is_jakarta_ee",
+              "title": "What is Jakarta EE?"
+            },
+            {
+              "id": "_jakarta_ee_services",
+              "title": "Jakarta EE Services"
+            },
+            {
+              "id": "_jakarta_ee_containers_and_servers",
+              "title": "Jakarta EE Containers and Servers"
+            },
+            {
+              "id": "_usage_of_java_standard_edition_se_apis",
+              "title": "Usage of Java Standard Edition (SE) APIs"
+            },
+            {
+              "id": "_how_do_i_get_jakarta_ee",
+              "title": "How do I get Jakarta EE?"
+            },
+            {
+              "id": "_further_reading",
+              "title": "Further Reading"
+            }
+          ]
+        },
+        {
+          "kind": "page",
+          "title": "Using the Tutorial Examples",
+          "path": "intro/usingexamples/usingexamples.html",
+          "sections": [
+            {
+              "id": "_required_software",
+              "title": "Required Software"
+            },
+            {
+              "id": "_starting_and_stopping_glassfish_server",
+              "title": "Starting and Stopping GlassFish Server"
+            },
+            {
+              "id": "_starting_the_administration_console",
+              "title": "Starting the Administration Console"
+            },
+            {
+              "id": "_starting_and_stopping_apache_derby",
+              "title": "Starting and Stopping Apache Derby"
+            },
+            {
+              "id": "_building_the_examples",
+              "title": "Building the Examples"
+            },
+            {
+              "id": "_tutorial_example_directory_structure",
+              "title": "Tutorial Example Directory Structure"
+            },
+            {
+              "id": "_jakarta_ee_maven_archetypes_in_the_tutorial",
+              "title": "Jakarta EE Maven Archetypes in the Tutorial"
+            },
+            {
+              "id": "_debugging_jakarta_ee_applications",
+              "title": "Debugging Jakarta EE Applications"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "title": "Platform Basics",
+      "children": [
+        {
+          "kind": "page",
+          "title": "Resource Creation",
+          "path": "platform/resource-creation/resource-creation.html",
+          "sections": [
+            {
+              "id": "_resources_and_jndi_naming",
+              "title": "Resources and JNDI Naming"
+            },
+            {
+              "id": "_datasource_objects_and_connection_pools",
+              "title": "DataSource Objects and Connection Pools"
+            },
+            {
+              "id": "_creating_resources_administratively",
+              "title": "Creating Resources Administratively"
+            }
+          ]
+        },
+        {
+          "kind": "page",
+          "title": "Injection",
+          "path": "platform/injection/injection.html",
+          "sections": [
+            {
+              "id": "_resource_injection",
+              "title": "Resource Injection"
+            },
+            {
+              "id": "_dependency_injection",
+              "title": "Dependency Injection"
+            },
+            {
+              "id": "_the_main_differences_between_resource_injection_and_dependency_injection",
+              "title": "The Main Differences between Resource Injection and Dependency Injection"
+            }
+          ]
+        },
+        {
+          "kind": "page",
+          "title": "Packaging",
+          "path": "platform/packaging/packaging.html",
+          "sections": [
+            {
+              "id": "_packaging_applications",
+              "title": "Packaging Applications"
+            },
+            {
+              "id": "_packaging_enterprise_beans",
+              "title": "Packaging Enterprise Beans"
+            },
+            {
+              "id": "_packaging_web_archives",
+              "title": "Packaging Web Archives"
+            },
+            {
+              "id": "_packaging_resource_adapter_archives",
+              "title": "Packaging Resource Adapter Archives"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "title": "Jakarta EE Core Profile",
+      "children": [
+        {
+          "kind": "group",
+          "title": "Jakarta CDI Lite",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Introduction to Jakarta Contexts and Dependency Injection",
+              "path": "cdi/cdi-basic/cdi-basic.html",
+              "sections": [
+                {
+                  "id": "_getting_started",
+                  "title": "Getting Started"
+                },
+                {
+                  "id": "_overview_of_cdi",
+                  "title": "Overview of CDI"
+                },
+                {
+                  "id": "_cdi_lite_vs_cdi_full",
+                  "title": "CDI Lite vs CDI Full"
+                },
+                {
+                  "id": "_about_beans",
+                  "title": "About Beans"
+                },
+                {
+                  "id": "_about_cdi_managed_beans",
+                  "title": "About CDI Managed Beans"
+                },
+                {
+                  "id": "_beans_as_injectable_objects",
+                  "title": "Beans as Injectable Objects"
+                },
+                {
+                  "id": "_using_qualifiers",
+                  "title": "Using Qualifiers"
+                },
+                {
+                  "id": "_injecting_beans",
+                  "title": "Injecting Beans"
+                },
+                {
+                  "id": "_using_scopes",
+                  "title": "Using Scopes"
+                },
+                {
+                  "id": "_giving_beans_el_names",
+                  "title": "Giving Beans EL Names"
+                },
+                {
+                  "id": "_adding_setter_and_getter_methods",
+                  "title": "Adding Setter and Getter Methods"
+                },
+                {
+                  "id": "_using_a_managed_bean_in_a_facelets_page",
+                  "title": "Using a Managed Bean in a Facelets Page"
+                },
+                {
+                  "id": "_injecting_objects_by_using_producer_methods",
+                  "title": "Injecting Objects by Using Producer Methods"
+                },
+                {
+                  "id": "_configuring_a_cdi_application",
+                  "title": "Configuring a CDI Application"
+                },
+                {
+                  "id": "_using_the_postconstruct_and_predestroy_annotations_with_cdi_managed_bean_classes",
+                  "title": "Using the @PostConstruct and @PreDestroy Annotations with CDI Managed Bean Classes"
+                },
+                {
+                  "id": "_further_information_about_cdi",
+                  "title": "Further Information about CDI"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Running the Basic Contexts and Dependency Injection Examples",
+              "path": "cdi/cdi-basicexamples/cdi-basicexamples.html",
+              "sections": [
+                {
+                  "id": "_building_and_running_the_cdi_samples",
+                  "title": "Building and Running the CDI Samples"
+                },
+                {
+                  "id": "_the_simplegreeting_cdi_example",
+                  "title": "The simplegreeting CDI Example"
+                },
+                {
+                  "id": "_the_guessnumber_cdi_cdi_example",
+                  "title": "The guessnumber-cdi CDI Example"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Using Jakarta EE Interceptors",
+              "path": "supporttechs/interceptors/interceptors.html",
+              "sections": [
+                {
+                  "id": "_overview_of_interceptors",
+                  "title": "Overview of Interceptors"
+                },
+                {
+                  "id": "_using_interceptors",
+                  "title": "Using Interceptors"
+                },
+                {
+                  "id": "_the_interceptor_example_application",
+                  "title": "The interceptor Example Application"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "title": "Jakarta REST",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Building RESTful Web Services with Jakarta REST",
+              "path": "websvcs/rest/rest.html",
+              "sections": [
+                {
+                  "id": "_what_are_restful_web_services",
+                  "title": "What Are RESTful Web Services?"
+                },
+                {
+                  "id": "_creating_a_restful_root_resource_class",
+                  "title": "Creating a RESTful Root Resource Class"
+                },
+                {
+                  "id": "_example_applications_for_jakarta_rest",
+                  "title": "Example Applications for Jakarta REST"
+                },
+                {
+                  "id": "_further_information_about_jakarta_rest",
+                  "title": "Further Information about Jakarta REST"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Accessing REST Resources with the Jakarta REST Client API",
+              "path": "websvcs/rest-client/rest-client.html",
+              "sections": [
+                {
+                  "id": "_overview_of_the_client_api",
+                  "title": "Overview of the Client API"
+                },
+                {
+                  "id": "_using_the_client_api_in_the_jakarta_rest_example_applications",
+                  "title": "Using the Client API in the Jakarta REST Example Applications"
+                },
+                {
+                  "id": "_advanced_features_of_the_client_api",
+                  "title": "Advanced Features of the Client API"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Jakarta REST: Advanced Topics and an Example",
+              "path": "websvcs/rest-advanced/rest-advanced.html",
+              "sections": [
+                {
+                  "id": "_annotations_for_field_and_bean_properties_of_resource_classes",
+                  "title": "Annotations for Field and Bean Properties of Resource Classes"
+                },
+                {
+                  "id": "_validating_resource_data_with_bean_validation",
+                  "title": "Validating Resource Data with Bean Validation"
+                },
+                {
+                  "id": "_subresources_and_runtime_resource_resolution",
+                  "title": "Subresources and Runtime Resource Resolution"
+                },
+                {
+                  "id": "_integrating_jakarta_rest_with_jakarta_enterprise_beans_technology_and_cdi",
+                  "title": "Integrating Jakarta REST with Jakarta Enterprise Beans Technology and CDI"
+                },
+                {
+                  "id": "_conditional_http_requests",
+                  "title": "Conditional HTTP Requests"
+                },
+                {
+                  "id": "_runtime_content_negotiation",
+                  "title": "Runtime Content Negotiation"
+                },
+                {
+                  "id": "_using_jakarta_rest_with_jakarta_xml_binding",
+                  "title": "Using Jakarta REST with Jakarta XML Binding"
+                },
+                {
+                  "id": "_the_customer_example_application",
+                  "title": "The customer Example Application"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "title": "Jakarta JSON",
+          "children": [
+            {
+              "kind": "page",
+              "title": "JSON Binding",
+              "path": "web/jsonb/jsonb.html",
+              "sections": [
+                {
+                  "id": "_json_binding_in_the_jakarta_ee_platform",
+                  "title": "JSON Binding in the Jakarta EE Platform"
+                },
+                {
+                  "id": "_overview_of_the_json_binding_api",
+                  "title": "Overview of the JSON Binding API"
+                },
+                {
+                  "id": "_running_the_jsonbbasics_example_application",
+                  "title": "Running the jsonbbasics Example Application"
+                },
+                {
+                  "id": "_further_information_about_the_jakarta_json_binding",
+                  "title": "Further Information about the Jakarta JSON Binding"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "JSON Processing",
+              "path": "web/jsonp/jsonp.html",
+              "sections": [
+                {
+                  "id": "_introduction_to_json",
+                  "title": "Introduction to JSON"
+                },
+                {
+                  "id": "_json_processing_in_the_jakarta_ee_platform",
+                  "title": "JSON Processing in the Jakarta EE Platform"
+                },
+                {
+                  "id": "_using_the_object_model_api",
+                  "title": "Using the Object Model API"
+                },
+                {
+                  "id": "_using_the_streaming_api",
+                  "title": "Using the Streaming API"
+                },
+                {
+                  "id": "_json_in_jakarta_ee_restful_web_services",
+                  "title": "JSON in Jakarta EE RESTful Web Services"
+                },
+                {
+                  "id": "_the_jsonpmodel_example_application",
+                  "title": "The jsonpmodel Example Application"
+                },
+                {
+                  "id": "_the_jsonpstreaming_example_application",
+                  "title": "The jsonpstreaming Example Application"
+                },
+                {
+                  "id": "_further_information_about_the_jakarta_json_processing",
+                  "title": "Further Information about the Jakarta JSON Processing"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "title": "Jakarta EE Web Profile",
+      "children": [
+        {
+          "kind": "group",
+          "title": "Jakarta CDI Full",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Jakarta Contexts and Dependency Injection: Advanced Topics",
+              "path": "cdi/cdi-adv/cdi-adv.html",
+              "sections": [
+                {
+                  "id": "_packaging_cdi_applications",
+                  "title": "Packaging CDI Applications"
+                },
+                {
+                  "id": "_using_alternatives_in_cdi_applications",
+                  "title": "Using Alternatives in CDI Applications"
+                },
+                {
+                  "id": "_using_producer_methods_producer_fields_and_disposer_methods_in_cdi_applications",
+                  "title": "Using Producer Methods, Producer Fields, and Disposer Methods in CDI Applications"
+                },
+                {
+                  "id": "_using_predefined_beans_in_cdi_applications",
+                  "title": "Using Predefined Beans in CDI Applications"
+                },
+                {
+                  "id": "_using_events_in_cdi_applications",
+                  "title": "Using Events in CDI Applications"
+                },
+                {
+                  "id": "_using_interceptors_in_cdi_applications",
+                  "title": "Using Interceptors in CDI Applications"
+                },
+                {
+                  "id": "_using_decorators_in_cdi_applications",
+                  "title": "Using Decorators in CDI Applications"
+                },
+                {
+                  "id": "_using_stereotypes_in_cdi_applications",
+                  "title": "Using Stereotypes in CDI Applications"
+                },
+                {
+                  "id": "_using_the_built_in_annotation_literals",
+                  "title": "Using the Built-In Annotation Literals"
+                },
+                {
+                  "id": "_using_the_configurators_interfaces",
+                  "title": "Using the Configurators Interfaces"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Bootstrapping a CDI Container in Java SE",
+              "path": "cdi/cdi-bootstrap-se8/cdi-bootstrap-se8.html",
+              "sections": [
+                {
+                  "id": "_the_bootstrap_api",
+                  "title": "The Bootstrap API"
+                },
+                {
+                  "id": "_configuring_the_cdi_container",
+                  "title": "Configuring the CDI Container"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Running the Advanced Contexts and Dependency Injection Examples",
+              "path": "cdi/cdi-adv-examples/cdi-adv-examples.html",
+              "sections": [
+                {
+                  "id": "_building_and_running_the_cdi_advanced_examples",
+                  "title": "Building and Running the CDI Advanced Examples"
+                },
+                {
+                  "id": "_the_encoder_example_using_alternatives",
+                  "title": "The encoder Example: Using Alternatives"
+                },
+                {
+                  "id": "_the_producermethods_example_using_a_producer_method_to_choose_a_bean_implementation",
+                  "title": "The producermethods Example: Using a Producer Method to Choose a Bean Implementation"
+                },
+                {
+                  "id": "_the_producerfields_example_using_producer_fields_to_generate_resources",
+                  "title": "The producerfields Example: Using Producer Fields to Generate Resources"
+                },
+                {
+                  "id": "_the_billpayment_example_using_events_and_interceptors",
+                  "title": "The billpayment Example: Using Events and Interceptors"
+                },
+                {
+                  "id": "_the_decorators_example_decorating_a_bean",
+                  "title": "The decorators Example: Decorating a Bean"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "title": "Jakarta Validation",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Introduction to Jakarta Bean Validation",
+              "path": "beanvalidation/bean-validation/bean-validation.html",
+              "sections": [
+                {
+                  "id": "_overview_of_jakarta_bean_validation",
+                  "title": "Overview of Jakarta Bean Validation"
+                },
+                {
+                  "id": "_using_jakarta_bean_validation_constraints",
+                  "title": "Using Jakarta Bean Validation Constraints"
+                },
+                {
+                  "id": "_repeating_annotations",
+                  "title": "Repeating Annotations"
+                },
+                {
+                  "id": "_validating_null_and_empty_strings",
+                  "title": "Validating Null and Empty Strings"
+                },
+                {
+                  "id": "_validating_constructors_and_methods",
+                  "title": "Validating Constructors and Methods"
+                },
+                {
+                  "id": "_further_information_about_jakarta_bean_validation",
+                  "title": "Further Information about Jakarta Bean Validation"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Bean Validation: Advanced Topics",
+              "path": "beanvalidation/bean-validation-advanced/bean-validation-advanced.html",
+              "sections": [
+                {
+                  "id": "_creating_custom_constraints",
+                  "title": "Creating Custom Constraints"
+                },
+                {
+                  "id": "_implementing_temporal_constraints_using_clockprovider",
+                  "title": "Implementing Temporal Constraints Using ClockProvider"
+                },
+                {
+                  "id": "_custom_constraints",
+                  "title": "Custom Constraints"
+                },
+                {
+                  "id": "_using_in_built_value_extractors_in_custom_containers",
+                  "title": "Using In-Built Value Extractors in Custom Containers"
+                },
+                {
+                  "id": "_customizing_validator_messages",
+                  "title": "Customizing Validator Messages"
+                },
+                {
+                  "id": "_grouping_constraints",
+                  "title": "Grouping Constraints"
+                },
+                {
+                  "id": "_using_method_constraints_in_type_hierarchies",
+                  "title": "Using Method Constraints in Type Hierarchies"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "page",
+          "title": "Jakarta Security",
+          "path": "security/security.html",
+          "sections": [
+            {
+              "id": "_overview",
+              "title": "Overview"
+            },
+            {
+              "id": "_provided_authentication_mechanisms_and_identity_stores",
+              "title": "Provided authentication mechanisms and identity stores"
+            },
+            {
+              "id": "_custom_authentication_mechanisms_and_identity_stores",
+              "title": "Custom authentication mechanisms and identity stores"
+            },
+            {
+              "id": "_authentication_mechanisms_and_identity_stores_from_other_apis",
+              "title": "Authentication mechanisms and identity stores from other APIs"
+            },
+            {
+              "id": "_securing_an_endpoint_with_basic_authentication",
+              "title": "Securing an endpoint with Basic authentication"
+            },
+            {
+              "id": "_securing_an_endpoint_with_basic_authentication_and_a_database_identity_store",
+              "title": "Securing an Endpoint with Basic Authentication and a Database Identity Store"
+            },
+            {
+              "id": "_securing_an_endpoint_with_basic_authentication_and_multiple_identity_stores",
+              "title": "Securing an endpoint with Basic authentication and multiple identity stores"
+            },
+            {
+              "id": "_securing_an_endpoint_with_form_authentication",
+              "title": "Securing an endpoint with Form authentication"
+            },
+            {
+              "id": "_securing_an_endpoint_with_basic_authentication_and_a_custom_algorithm_for_handling_multiple_identity_stores",
+              "title": "Securing an endpoint with Basic authentication and a custom algorithm for handling multiple identity stores"
+            },
+            {
+              "id": "_securing_an_endpoint_with_a_custom_authentication_mechanism_and_a_custom_identity_store",
+              "title": "Securing an endpoint with a custom authentication mechanism and a custom identity store"
+            },
+            {
+              "id": "_securing_an_endpoint_with_form_authentication_and_remember_me",
+              "title": "Securing an endpoint with Form authentication and remember-me"
+            },
+            {
+              "id": "_securing_an_endpoint_with_a_custom_authentication_mechanism_a_custom_identity_store_and_remember_me",
+              "title": "Securing an endpoint with a custom authentication mechanism, a custom identity store and remember-me"
+            },
+            {
+              "id": "_securing_an_endpoint_with_openid_connect_authentication",
+              "title": "Securing an endpoint with OpenID Connect authentication"
+            },
+            {
+              "id": "_securing_an_endpoint_with_basic_authentication_and_an_ldap_identity_store",
+              "title": "Securing an endpoint with Basic authentication and an LDAP identity store"
+            },
+            {
+              "id": "_securing_an_endpoint_with_custom_form_authentication",
+              "title": "Securing an endpoint with Custom Form authentication"
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "title": "Jakarta Servlets",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Getting Started with Web Applications",
+              "path": "web/webapp/webapp.html",
+              "sections": [
+                {
+                  "id": "_web_applications",
+                  "title": "Web Applications"
+                },
+                {
+                  "id": "_the_web_application_archive",
+                  "title": "The Web Application Archive"
+                },
+                {
+                  "id": "_hello_world_web_application_using_jakarta_servlet",
+                  "title": "Hello World Web Application Using Jakarta Servlet"
+                },
+                {
+                  "id": "_hello_world_web_application_using_jakarta_faces",
+                  "title": "Hello World Web Application Using Jakarta Faces"
+                },
+                {
+                  "id": "_jakarta_servlet_deployment_descriptor",
+                  "title": "Jakarta Servlet Deployment Descriptor"
+                },
+                {
+                  "id": "_further_information_about_web_applications",
+                  "title": "Further Information about Web Applications"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Jakarta Servlet",
+              "path": "web/servlets/servlets.html",
+              "sections": [
+                {
+                  "id": "_what_is_a_servlet",
+                  "title": "What Is a Servlet?"
+                },
+                {
+                  "id": "_servlet_lifecycle",
+                  "title": "Servlet Lifecycle"
+                },
+                {
+                  "id": "_sharing_information",
+                  "title": "Sharing Information"
+                },
+                {
+                  "id": "_creating_and_initializing_a_servlet",
+                  "title": "Creating and Initializing a Servlet"
+                },
+                {
+                  "id": "_writing_service_methods",
+                  "title": "Writing Service Methods"
+                },
+                {
+                  "id": "_handling_servlet_lifecycle_events",
+                  "title": "Handling Servlet Lifecycle Events"
+                },
+                {
+                  "id": "_handling_servlet_errors",
+                  "title": "Handling Servlet Errors"
+                },
+                {
+                  "id": "_filtering_requests_and_responses",
+                  "title": "Filtering Requests and Responses"
+                },
+                {
+                  "id": "_invoking_other_web_resources",
+                  "title": "Invoking Other Web Resources"
+                },
+                {
+                  "id": "_accessing_the_web_context",
+                  "title": "Accessing the Web Context"
+                },
+                {
+                  "id": "_maintaining_client_state",
+                  "title": "Maintaining Client State"
+                },
+                {
+                  "id": "_finalizing_a_servlet",
+                  "title": "Finalizing a Servlet"
+                },
+                {
+                  "id": "_uploading_files_with_jakarta_servlet_technology",
+                  "title": "Uploading Files with Jakarta Servlet Technology"
+                },
+                {
+                  "id": "_asynchronous_processing",
+                  "title": "Asynchronous Processing"
+                },
+                {
+                  "id": "_nonblocking_io",
+                  "title": "Nonblocking I/O"
+                },
+                {
+                  "id": "_server_push",
+                  "title": "Server Push"
+                },
+                {
+                  "id": "_protocol_upgrade_processing",
+                  "title": "Protocol Upgrade Processing"
+                },
+                {
+                  "id": "_http_trailer",
+                  "title": "HTTP Trailer"
+                },
+                {
+                  "id": "_the_mood_example_application",
+                  "title": "The mood Example Application"
+                },
+                {
+                  "id": "_the_fileupload_example_application",
+                  "title": "The fileupload Example Application"
+                },
+                {
+                  "id": "_the_dukeetf_example_application",
+                  "title": "The dukeetf Example Application"
+                },
+                {
+                  "id": "_further_information_about_jakarta_servlet_technology",
+                  "title": "Further Information about Jakarta Servlet Technology"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "title": "Jakarta Faces",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Jakarta Faces Technology",
+              "path": "web/faces-intro/faces-intro.html",
+              "sections": [
+                {
+                  "id": "_introduction_to_jakarta_faces_technology",
+                  "title": "Introduction to Jakarta Faces Technology"
+                },
+                {
+                  "id": "_what_is_a_jakarta_faces_application",
+                  "title": "What Is a Jakarta Faces Application?"
+                },
+                {
+                  "id": "_jakarta_faces_technology_benefits",
+                  "title": "Jakarta Faces Technology Benefits"
+                },
+                {
+                  "id": "_a_simple_jakarta_faces_application",
+                  "title": "A Simple Jakarta Faces Application"
+                },
+                {
+                  "id": "_user_interface_component_model",
+                  "title": "User Interface Component Model"
+                },
+                {
+                  "id": "_navigation_model",
+                  "title": "Navigation Model"
+                },
+                {
+                  "id": "_the_lifecycle_of_a_jakarta_faces_application",
+                  "title": "The Lifecycle of a Jakarta Faces Application"
+                },
+                {
+                  "id": "_partial_processing_and_partial_rendering",
+                  "title": "Partial Processing and Partial Rendering"
+                },
+                {
+                  "id": "_further_information_about_jakarta_faces_technology",
+                  "title": "Further Information about Jakarta Faces Technology"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Introduction to Facelets",
+              "path": "web/faces-facelets/faces-facelets.html",
+              "sections": [
+                {
+                  "id": "_what_is_facelets",
+                  "title": "What Is Facelets?"
+                },
+                {
+                  "id": "_the_lifecycle_of_a_facelets_application",
+                  "title": "The Lifecycle of a Facelets Application"
+                },
+                {
+                  "id": "_developing_a_simple_facelets_application_the_guessnumber_faces_example_application",
+                  "title": "Developing a Simple Facelets Application: The guessnumber-faces Example Application"
+                },
+                {
+                  "id": "_using_facelets_templates",
+                  "title": "Using Facelets Templates"
+                },
+                {
+                  "id": "_composite_components",
+                  "title": "Composite Components"
+                },
+                {
+                  "id": "_web_resources",
+                  "title": "Web Resources"
+                },
+                {
+                  "id": "_relocatable_resources",
+                  "title": "Relocatable Resources"
+                },
+                {
+                  "id": "_resource_library_contracts",
+                  "title": "Resource Library Contracts"
+                },
+                {
+                  "id": "_html5_friendly_markup",
+                  "title": "HTML5-Friendly Markup"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Using Jakarta Faces Technology in Web Pages",
+              "path": "web/faces-page/faces-page.html",
+              "sections": [
+                {
+                  "id": "_setting_up_a_page",
+                  "title": "Setting Up a Page"
+                },
+                {
+                  "id": "_adding_components_to_a_page_using_html_tag_library_tags",
+                  "title": "Adding Components to a Page Using HTML Tag Library Tags"
+                },
+                {
+                  "id": "_using_core_tags",
+                  "title": "Using Core Tags"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Using Converters, Listeners, and Validators",
+              "path": "web/faces-page-core/faces-page-core.html",
+              "sections": [
+                {
+                  "id": "_using_the_standard_converters",
+                  "title": "Using the Standard Converters"
+                },
+                {
+                  "id": "_registering_listeners_on_components",
+                  "title": "Registering Listeners on Components"
+                },
+                {
+                  "id": "_using_the_standard_validators",
+                  "title": "Using the Standard Validators"
+                },
+                {
+                  "id": "_referencing_a_managed_bean_method",
+                  "title": "Referencing a Managed Bean Method"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Developing with Jakarta Faces Technology",
+              "path": "web/faces-develop/faces-develop.html",
+              "sections": [
+                {
+                  "id": "_managed_beans_in_jakarta_faces_technology",
+                  "title": "Managed Beans in Jakarta Faces Technology"
+                },
+                {
+                  "id": "_writing_bean_properties",
+                  "title": "Writing Bean Properties"
+                },
+                {
+                  "id": "_writing_managed_bean_methods",
+                  "title": "Writing Managed Bean Methods"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Using Ajax with Jakarta Faces Technology",
+              "path": "web/faces-ajax/faces-ajax.html",
+              "sections": [
+                {
+                  "id": "_overview_of_ajax",
+                  "title": "Overview of Ajax"
+                },
+                {
+                  "id": "_using_ajax_functionality_with_jakarta_faces_technology",
+                  "title": "Using Ajax Functionality with Jakarta Faces Technology"
+                },
+                {
+                  "id": "_using_ajax_with_facelets",
+                  "title": "Using Ajax with Facelets"
+                },
+                {
+                  "id": "_sending_an_ajax_request",
+                  "title": "Sending an Ajax Request"
+                },
+                {
+                  "id": "_monitoring_events_on_the_client",
+                  "title": "Monitoring Events on the Client"
+                },
+                {
+                  "id": "_handling_errors",
+                  "title": "Handling Errors"
+                },
+                {
+                  "id": "_receiving_an_ajax_response",
+                  "title": "Receiving an Ajax Response"
+                },
+                {
+                  "id": "_ajax_request_lifecycle",
+                  "title": "Ajax Request Lifecycle"
+                },
+                {
+                  "id": "_grouping_of_components",
+                  "title": "Grouping of Components"
+                },
+                {
+                  "id": "_loading_javascript_as_a_resource",
+                  "title": "Loading JavaScript as a Resource"
+                },
+                {
+                  "id": "_the_ajaxguessnumber_example_application",
+                  "title": "The ajaxguessnumber Example Application"
+                },
+                {
+                  "id": "_further_information_about_ajax_in_jakarta_faces_technology",
+                  "title": "Further Information about Ajax in Jakarta Faces Technology"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Composite Components: Advanced Topics and an Example",
+              "path": "web/faces-advanced-cc/faces-advanced-cc.html",
+              "sections": [
+                {
+                  "id": "_attributes_of_a_composite_component",
+                  "title": "Attributes of a Composite Component"
+                },
+                {
+                  "id": "_invoking_a_managed_bean",
+                  "title": "Invoking a Managed Bean"
+                },
+                {
+                  "id": "_validating_composite_component_values",
+                  "title": "Validating Composite Component Values"
+                },
+                {
+                  "id": "_the_compositecomponentexample_example_application",
+                  "title": "The compositecomponentexample Example Application"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Creating Custom UI Components and Other Custom Objects",
+              "path": "web/faces-custom/faces-custom.html",
+              "sections": [
+                {
+                  "id": "_introduction_to_creating_custom_components",
+                  "title": "Introduction to Creating Custom Components"
+                },
+                {
+                  "id": "_determining_whether_you_need_a_custom_component_or_renderer",
+                  "title": "Determining Whether You Need a Custom Component or Renderer"
+                },
+                {
+                  "id": "_understanding_the_image_map_example",
+                  "title": "Understanding the Image Map Example"
+                },
+                {
+                  "id": "_steps_for_creating_a_custom_component",
+                  "title": "Steps for Creating a Custom Component"
+                },
+                {
+                  "id": "_creating_custom_component_classes",
+                  "title": "Creating Custom Component Classes"
+                },
+                {
+                  "id": "_delegating_rendering_to_a_renderer",
+                  "title": "Delegating Rendering to a Renderer"
+                },
+                {
+                  "id": "_implementing_an_event_listener",
+                  "title": "Implementing an Event Listener"
+                },
+                {
+                  "id": "_handling_events_for_custom_components",
+                  "title": "Handling Events for Custom Components"
+                },
+                {
+                  "id": "_defining_the_custom_component_tag_in_a_tag_library_descriptor",
+                  "title": "Defining the Custom Component Tag in a Tag Library Descriptor"
+                },
+                {
+                  "id": "_using_a_custom_component",
+                  "title": "Using a Custom Component"
+                },
+                {
+                  "id": "_creating_and_using_a_custom_converter",
+                  "title": "Creating and Using a Custom Converter"
+                },
+                {
+                  "id": "_creating_and_using_a_custom_validator",
+                  "title": "Creating and Using a Custom Validator"
+                },
+                {
+                  "id": "_binding_component_values_and_instances_to_managed_bean_properties",
+                  "title": "Binding Component Values and Instances to Managed Bean Properties"
+                },
+                {
+                  "id": "_binding_converters_listeners_and_validators_to_managed_bean_properties",
+                  "title": "Binding Converters, Listeners, and Validators to Managed Bean Properties"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Configuring Jakarta Faces Applications",
+              "path": "web/faces-configure/faces-configure.html",
+              "sections": [
+                {
+                  "id": "_introduction_to_configuring_jakarta_faces_applications",
+                  "title": "Introduction to Configuring Jakarta Faces Applications"
+                },
+                {
+                  "id": "_using_annotations_to_configure_managed_beans",
+                  "title": "Using Annotations to Configure Managed Beans"
+                },
+                {
+                  "id": "_application_configuration_resource_file",
+                  "title": "Application Configuration Resource File"
+                },
+                {
+                  "id": "_using_faces_flows",
+                  "title": "Using Faces Flows"
+                },
+                {
+                  "id": "_configuring_managed_beans",
+                  "title": "Configuring Managed Beans"
+                },
+                {
+                  "id": "_registering_application_messages",
+                  "title": "Registering Application Messages"
+                },
+                {
+                  "id": "_using_default_validators",
+                  "title": "Using Default Validators"
+                },
+                {
+                  "id": "_registering_a_custom_validator",
+                  "title": "Registering a Custom Validator"
+                },
+                {
+                  "id": "_registering_a_custom_converter",
+                  "title": "Registering a Custom Converter"
+                },
+                {
+                  "id": "_configuring_navigation_rules",
+                  "title": "Configuring Navigation Rules"
+                },
+                {
+                  "id": "_registering_a_custom_renderer_with_a_render_kit",
+                  "title": "Registering a Custom Renderer with a Render Kit"
+                },
+                {
+                  "id": "_registering_a_custom_component",
+                  "title": "Registering a Custom Component"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Using WebSockets with Jakarta Faces Technology",
+              "path": "web/faces-ws/faces-ws.html",
+              "sections": [
+                {
+                  "id": "_about_websockets_in_jakarta_faces",
+                  "title": "About WebSockets in Jakarta Faces"
+                },
+                {
+                  "id": "_configuring_websockets",
+                  "title": "Configuring WebSockets"
+                },
+                {
+                  "id": "_using_the_fwebsocket_tag",
+                  "title": "Using the f:websocket Tag"
+                },
+                {
+                  "id": "_websocket_scopes_and_users",
+                  "title": "WebSocket Scopes and Users"
+                },
+                {
+                  "id": "_conditionally_connecting_websockets",
+                  "title": "Conditionally Connecting WebSockets"
+                },
+                {
+                  "id": "_websocket_security_considerations",
+                  "title": "WebSocket Security Considerations"
+                },
+                {
+                  "id": "_using_ajax_with_websockets",
+                  "title": "Using Ajax With WebSockets"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Internationalizing and Localizing Web Applications",
+              "path": "web/webi18n/webi18n.html",
+              "sections": [
+                {
+                  "id": "_java_platform_localization_classes",
+                  "title": "Java Platform Localization Classes"
+                },
+                {
+                  "id": "_providing_localized_messages_and_labels",
+                  "title": "Providing Localized Messages and Labels"
+                },
+                {
+                  "id": "_date_and_number_formatting",
+                  "title": "Date and Number Formatting"
+                },
+                {
+                  "id": "_character_sets_and_encodings",
+                  "title": "Character Sets and Encodings"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "page",
+          "title": "Jakarta WebSocket",
+          "path": "web/websocket/websocket.html",
+          "sections": [
+            {
+              "id": "_introduction_to_websocket",
+              "title": "Introduction to WebSocket"
+            },
+            {
+              "id": "_creating_websocket_applications_in_the_jakarta_ee_platform",
+              "title": "Creating WebSocket Applications in the Jakarta EE Platform"
+            },
+            {
+              "id": "_programmatic_endpoints",
+              "title": "Programmatic Endpoints"
+            },
+            {
+              "id": "_annotated_endpoints",
+              "title": "Annotated Endpoints"
+            },
+            {
+              "id": "_sending_and_receiving_messages",
+              "title": "Sending and Receiving Messages"
+            },
+            {
+              "id": "_maintaining_client_state",
+              "title": "Maintaining Client State"
+            },
+            {
+              "id": "_using_encoders_and_decoders",
+              "title": "Using Encoders and Decoders"
+            },
+            {
+              "id": "_path_parameters",
+              "title": "Path Parameters"
+            },
+            {
+              "id": "_handling_errors",
+              "title": "Handling Errors"
+            },
+            {
+              "id": "_specifying_an_endpoint_configurator_class",
+              "title": "Specifying an Endpoint Configurator Class"
+            },
+            {
+              "id": "_the_dukeetf2_example_application",
+              "title": "The dukeetf2 Example Application"
+            },
+            {
+              "id": "_the_websocketbot_example_application",
+              "title": "The websocketbot Example Application"
+            },
+            {
+              "id": "_further_information_about_websocket",
+              "title": "Further Information about WebSocket"
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "title": "Jakarta Persistence",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Introduction to Jakarta Persistence",
+              "path": "persist/persistence-intro/persistence-intro.html",
+              "sections": [
+                {
+                  "id": "_overview_of_jakarta_persistence",
+                  "title": "Overview of Jakarta Persistence"
+                },
+                {
+                  "id": "_entities",
+                  "title": "Entities"
+                },
+                {
+                  "id": "_entity_inheritance",
+                  "title": "Entity Inheritance"
+                },
+                {
+                  "id": "_managing_entities",
+                  "title": "Managing Entities"
+                },
+                {
+                  "id": "_querying_entities",
+                  "title": "Querying Entities"
+                },
+                {
+                  "id": "_database_schema_creation",
+                  "title": "Database Schema Creation"
+                },
+                {
+                  "id": "_further_information_about_persistence",
+                  "title": "Further Information about Persistence"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Running the Persistence Examples",
+              "path": "persist/persistence-basicexamples/persistence-basicexamples.html",
+              "sections": [
+                {
+                  "id": "_overview_of_the_persistence_examples",
+                  "title": "Overview of the Persistence Examples"
+                },
+                {
+                  "id": "_the_order_application",
+                  "title": "The order Application"
+                },
+                {
+                  "id": "_the_roster_application",
+                  "title": "The roster Application"
+                },
+                {
+                  "id": "_the_address_book_application",
+                  "title": "The address-book Application"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "The Jakarta Persistence Query Language",
+              "path": "persist/persistence-querylanguage/persistence-querylanguage.html",
+              "sections": [
+                {
+                  "id": "_overview_of_the_jakarta_persistence_query_language",
+                  "title": "Overview of the Jakarta Persistence Query Language"
+                },
+                {
+                  "id": "_query_language_terminology",
+                  "title": "Query Language Terminology"
+                },
+                {
+                  "id": "_creating_queries_using_the_jakarta_persistence_query_language",
+                  "title": "Creating Queries Using the Jakarta Persistence Query Language"
+                },
+                {
+                  "id": "_simplified_query_language_syntax",
+                  "title": "Simplified Query Language Syntax"
+                },
+                {
+                  "id": "_example_queries",
+                  "title": "Example Queries"
+                },
+                {
+                  "id": "_full_query_language_syntax",
+                  "title": "Full Query Language Syntax"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Using the Criteria API to Create Queries",
+              "path": "persist/persistence-criteria/persistence-criteria.html",
+              "sections": [
+                {
+                  "id": "_overview_of_the_criteria_and_metamodel_apis",
+                  "title": "Overview of the Criteria and Metamodel APIs"
+                },
+                {
+                  "id": "_using_the_metamodel_api_to_model_entity_classes",
+                  "title": "Using the Metamodel API to Model Entity Classes"
+                },
+                {
+                  "id": "_using_the_criteria_api_and_metamodel_api_to_create_basic_typesafe_queries",
+                  "title": "Using the Criteria API and Metamodel API to Create Basic Typesafe Queries"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Creating and Using String-Based Criteria Queries",
+              "path": "persist/persistence-string-queries/persistence-string-queries.html",
+              "sections": [
+                {
+                  "id": "_overview_of_string_based_criteria_api_queries",
+                  "title": "Overview of String-Based Criteria API Queries"
+                },
+                {
+                  "id": "_creating_string_based_queries",
+                  "title": "Creating String-Based Queries"
+                },
+                {
+                  "id": "_executing_string_based_queries",
+                  "title": "Executing String-Based Queries"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Controlling Concurrent Access to Entity Data with Locking",
+              "path": "persist/persistence-locking/persistence-locking.html",
+              "sections": [
+                {
+                  "id": "_overview_of_entity_locking_and_concurrency",
+                  "title": "Overview of Entity Locking and Concurrency"
+                },
+                {
+                  "id": "_lock_modes",
+                  "title": "Lock Modes"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Creating Fetch Plans with Entity Graphs",
+              "path": "persist/persistence-entitygraphs/persistence-entitygraphs.html",
+              "sections": [
+                {
+                  "id": "_overview_of_using_fetch_plans_and_entity_graphs",
+                  "title": "Overview of Using Fetch Plans and Entity Graphs"
+                },
+                {
+                  "id": "_entity_graph_basics",
+                  "title": "Entity Graph Basics"
+                },
+                {
+                  "id": "_using_named_entity_graphs",
+                  "title": "Using Named Entity Graphs"
+                },
+                {
+                  "id": "_using_entity_graphs_in_query_operations",
+                  "title": "Using Entity Graphs in Query Operations"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Using a Second-Level Cache with Jakarta Persistence Applications",
+              "path": "persist/persistence-cache/persistence-cache.html",
+              "sections": [
+                {
+                  "id": "_overview_of_the_second_level_cache",
+                  "title": "Overview of the Second-Level Cache"
+                },
+                {
+                  "id": "_specifying_the_cache_mode_settings_to_improve_performance",
+                  "title": "Specifying the Cache Mode Settings to Improve Performance"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "title": "Jakarta Enterprise Beans Lite",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Enterprise Beans",
+              "path": "entbeans/ejb-intro/ejb-intro.html",
+              "sections": [
+                {
+                  "id": "_what_is_an_enterprise_bean",
+                  "title": "What Is an Enterprise Bean?"
+                },
+                {
+                  "id": "_what_is_a_session_bean",
+                  "title": "What Is a Session Bean?"
+                },
+                {
+                  "id": "_what_is_a_message_driven_bean",
+                  "title": "What Is a Message-Driven Bean?"
+                },
+                {
+                  "id": "_accessing_enterprise_beans",
+                  "title": "Accessing Enterprise Beans"
+                },
+                {
+                  "id": "_the_contents_of_an_enterprise_bean",
+                  "title": "The Contents of an Enterprise Bean"
+                },
+                {
+                  "id": "_naming_conventions_for_enterprise_beans",
+                  "title": "Naming Conventions for Enterprise Beans"
+                },
+                {
+                  "id": "_the_lifecycles_of_enterprise_beans",
+                  "title": "The Lifecycles of Enterprise Beans"
+                },
+                {
+                  "id": "_further_information_about_enterprise_beans",
+                  "title": "Further Information about Enterprise Beans"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Getting Started with Enterprise Beans",
+              "path": "entbeans/ejb-gettingstarted/ejb-gettingstarted.html",
+              "sections": [
+                {
+                  "id": "_starting_with_enterprise_beans",
+                  "title": "Starting With Enterprise Beans"
+                },
+                {
+                  "id": "_creating_the_enterprise_bean",
+                  "title": "Creating the Enterprise Bean"
+                },
+                {
+                  "id": "_modifying_the_jakarta_ee_application",
+                  "title": "Modifying the Jakarta EE Application"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Running the Enterprise Bean Examples",
+              "path": "entbeans/ejb-basicexamples/ejb-basicexamples.html",
+              "sections": [
+                {
+                  "id": "_overview_of_the_jakarta_enterprise_beans_examples",
+                  "title": "Overview of the Jakarta Enterprise Beans Examples"
+                },
+                {
+                  "id": "_the_cart_example",
+                  "title": "The cart Example"
+                },
+                {
+                  "id": "_a_singleton_session_bean_example_counter",
+                  "title": "A Singleton Session Bean Example: counter"
+                },
+                {
+                  "id": "_a_web_service_example_helloservice",
+                  "title": "A Web Service Example: helloservice"
+                },
+                {
+                  "id": "_using_the_timer_service",
+                  "title": "Using the Timer Service"
+                },
+                {
+                  "id": "_handling_exceptions",
+                  "title": "Handling Exceptions"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Using Asynchronous Method Invocation in Session Beans",
+              "path": "entbeans/ejb-async/ejb-async.html",
+              "sections": [
+                {
+                  "id": "_asynchronous_method_invocation",
+                  "title": "Asynchronous Method Invocation"
+                },
+                {
+                  "id": "_the_async_example_application",
+                  "title": "The async Example Application"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "title": "Jakarta EE Platform",
+      "children": [
+        {
+          "kind": "page",
+          "title": "Jakarta Mail",
+          "path": "messaging/mail-api/mail-api.html",
+          "sections": []
+        },
+        {
+          "kind": "group",
+          "title": "Jakarta Messaging",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Jakarta Messaging Concepts",
+              "path": "messaging/jms-concepts/jms-concepts.html",
+              "sections": [
+                {
+                  "id": "_jakarta_messaging_overview",
+                  "title": "Jakarta Messaging Overview"
+                },
+                {
+                  "id": "_basic_jakarta_messaging_concepts",
+                  "title": "Basic Jakarta Messaging Concepts"
+                },
+                {
+                  "id": "_jakarta_messaging_programming_model",
+                  "title": "Jakarta Messaging Programming Model"
+                },
+                {
+                  "id": "_using_advanced_jakarta_messaging_features",
+                  "title": "Using Advanced Jakarta Messaging Features"
+                },
+                {
+                  "id": "_using_jakarta_messaging_in_jakarta_ee_applications",
+                  "title": "Using Jakarta Messaging in Jakarta EE Applications"
+                },
+                {
+                  "id": "_further_information_about_jakarta_messaging",
+                  "title": "Further Information about Jakarta Messaging"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Jakarta Messaging Examples",
+              "path": "messaging/jms-examples/jms-examples.html",
+              "sections": [
+                {
+                  "id": "_building_and_running_jakarta_messaging_examples",
+                  "title": "Building and Running Jakarta Messaging Examples"
+                },
+                {
+                  "id": "_overview_of_the_jakarta_messaging_examples",
+                  "title": "Overview of the Jakarta Messaging Examples"
+                },
+                {
+                  "id": "_writing_simple_jakarta_messaging_applications",
+                  "title": "Writing Simple Jakarta Messaging Applications"
+                },
+                {
+                  "id": "_writing_more_advanced_jakarta_messaging_applications",
+                  "title": "Writing More Advanced Jakarta Messaging Applications"
+                },
+                {
+                  "id": "_writing_high_performance_and_scalable_jakarta_messaging_applications",
+                  "title": "Writing High Performance and Scalable Jakarta Messaging Applications"
+                },
+                {
+                  "id": "_sending_and_receiving_messages_using_a_simple_web_application",
+                  "title": "Sending and Receiving Messages Using a Simple Web Application"
+                },
+                {
+                  "id": "_receiving_messages_asynchronously_using_a_message_driven_bean",
+                  "title": "Receiving Messages Asynchronously Using a Message-Driven Bean"
+                },
+                {
+                  "id": "_sending_messages_from_a_session_bean_to_an_mdb",
+                  "title": "Sending Messages from a Session Bean to an MDB"
+                },
+                {
+                  "id": "_using_an_entity_to_join_messages_from_two_mdbs",
+                  "title": "Using an Entity to Join Messages from Two MDBs"
+                },
+                {
+                  "id": "_using_netbeans_ide_to_create_jakarta_messaging_resources",
+                  "title": "Using NetBeans IDE to Create Jakarta Messaging Resources"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "page",
+          "title": "Jakarta Batch",
+          "path": "supporttechs/batch-processing/batch-processing.html",
+          "sections": [
+            {
+              "id": "_introduction_to_batch_processing",
+              "title": "Introduction to Batch Processing"
+            },
+            {
+              "id": "_batch_processing_in_jakarta_ee",
+              "title": "Batch Processing in Jakarta EE"
+            },
+            {
+              "id": "_simple_use_case",
+              "title": "Simple Use Case"
+            },
+            {
+              "id": "_using_the_job_specification_language",
+              "title": "Using the Job Specification Language"
+            },
+            {
+              "id": "_creating_batch_artifacts",
+              "title": "Creating Batch Artifacts"
+            },
+            {
+              "id": "_submitting_jobs_to_the_batch_runtime",
+              "title": "Submitting Jobs to the Batch Runtime"
+            },
+            {
+              "id": "_packaging_batch_applications",
+              "title": "Packaging Batch Applications"
+            },
+            {
+              "id": "_the_webserverlog_example_application",
+              "title": "The webserverlog Example Application"
+            },
+            {
+              "id": "_the_phonebilling_example_application",
+              "title": "The phonebilling Example Application"
+            },
+            {
+              "id": "_further_information_about_batch_processing",
+              "title": "Further Information about Batch Processing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "title": "Advanced",
+      "children": [
+        {
+          "kind": "group",
+          "title": "Web Profile",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Jakarta Authentication",
+              "path": "security/security-authentication/security-authentication.html",
+              "sections": []
+            },
+            {
+              "kind": "page",
+              "title": "Jakarta Authorization",
+              "path": "security/security-authorization/security-authorization.html",
+              "sections": []
+            },
+            {
+              "kind": "page",
+              "title": "Jakarta Transactions",
+              "path": "supporttechs/transactions/transactions.html",
+              "sections": [
+                {
+                  "id": "_overview_of_transactions",
+                  "title": "Overview of Transactions"
+                },
+                {
+                  "id": "_transactions_in_jakarta_ee_applications",
+                  "title": "Transactions in Jakarta EE Applications"
+                },
+                {
+                  "id": "_what_is_a_transaction",
+                  "title": "What Is a Transaction?"
+                },
+                {
+                  "id": "_container_managed_transactions",
+                  "title": "Container-Managed Transactions"
+                },
+                {
+                  "id": "_bean_managed_transactions",
+                  "title": "Bean-Managed Transactions"
+                },
+                {
+                  "id": "_transaction_timeouts",
+                  "title": "Transaction Timeouts"
+                },
+                {
+                  "id": "_updating_multiple_databases",
+                  "title": "Updating Multiple Databases"
+                },
+                {
+                  "id": "_transactions_in_web_components",
+                  "title": "Transactions in Web Components"
+                },
+                {
+                  "id": "_further_information_about_transactions",
+                  "title": "Further Information about Transactions"
+                }
+              ]
+            },
+            {
+              "kind": "page",
+              "title": "Jakarta Concurrency",
+              "path": "supporttechs/concurrency-utilities/concurrency-utilities.html",
+              "sections": [
+                {
+                  "id": "_concurrency_basics",
+                  "title": "Concurrency Basics"
+                },
+                {
+                  "id": "_main_components_of_the_concurrency_utilities",
+                  "title": "Main Components of the Concurrency Utilities"
+                },
+                {
+                  "id": "_concurrency_and_transactions",
+                  "title": "Concurrency and Transactions"
+                },
+                {
+                  "id": "_concurrency_and_security",
+                  "title": "Concurrency and Security"
+                },
+                {
+                  "id": "_the_jobs_concurrency_example",
+                  "title": "The jobs Concurrency Example"
+                },
+                {
+                  "id": "_the_taskcreator_concurrency_example",
+                  "title": "The taskcreator Concurrency Example"
+                },
+                {
+                  "id": "_further_information_about_jakarta_concurrency",
+                  "title": "Further Information about Jakarta Concurrency"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "title": "Jakarta EE Platform",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Jakarta Connectors",
+              "path": "supporttechs/connectors/connectors.html",
+              "sections": []
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "title": "Optional Components",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Jakarta Expression Language",
+              "path": "web/faces-el/faces-el.html",
+              "sections": [
+                {
+                  "id": "_overview_of_the_el",
+                  "title": "Overview of the EL"
+                },
+                {
+                  "id": "_immediate_and_deferred_evaluation_syntax",
+                  "title": "Immediate and Deferred Evaluation Syntax"
+                },
+                {
+                  "id": "_value_and_method_expressions",
+                  "title": "Value and Method Expressions"
+                },
+                {
+                  "id": "_operations_on_collection_objects",
+                  "title": "Operations on Collection Objects"
+                },
+                {
+                  "id": "_operators",
+                  "title": "Operators"
+                },
+                {
+                  "id": "_reserved_words",
+                  "title": "Reserved Words"
+                },
+                {
+                  "id": "_examples_of_el_expressions",
+                  "title": "Examples of EL Expressions"
+                },
+                {
+                  "id": "_further_information_about_the_expression_language",
+                  "title": "Further Information about the Expression Language"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "title": "Archived",
+      "children": [
+        {
+          "kind": "group",
+          "title": "Web Profile",
+          "children": [
+            {
+              "kind": "page",
+              "title": "Jakarta Pages",
+              "path": "web/jakarta-pages/jakarta-pages.html",
+              "sections": []
+            },
+            {
+              "kind": "page",
+              "title": "Jakarta Tags",
+              "path": "web/jakarta-tags/jakarta-tags.html",
+              "sections": []
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "title": "Jakarta EE Platform",
+          "children": [
+            {
+              "kind": "page",
+              "title": "XML Web Services",
+              "path": "websvcs/xml-websvcs/xml-websvcs.html",
+              "sections": []
+            },
+            {
+              "kind": "page",
+              "title": "Jakarta Enterprise Beans Full",
+              "path": "entbeans/ejb-full/ejb-full.html",
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generated": "2026-12-07T10:02:52.192Z"
+}

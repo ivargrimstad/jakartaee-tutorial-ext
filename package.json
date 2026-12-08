@@ -1,0 +1,445 @@
+{
+  "name": "jakartaee-tutorial",
+  "displayName": "Jakarta EE Tutorial",
+  "description": "Read the Jakarta EE Tutorial and work with its examples without leaving your editor.",
+  "version": "0.1.0",
+  "publisher": "jakartaee",
+  "license": "EPL-2.0",
+  "icon": "media/icon.png",
+  "homepage": "https://jakarta.ee/learn/docs/jakartaee-tutorial/current/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jakartaee/jakartaee-tutorial-ext.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jakartaee/jakartaee-tutorial-ext/issues"
+  },
+  "keywords": [
+    "jakarta ee",
+    "jakartaee",
+    "java",
+    "tutorial",
+    "documentation",
+    "cdi",
+    "rest",
+    "faces",
+    "persistence"
+  ],
+  "categories": [
+    "Education",
+    "Programming Languages",
+    "Other"
+  ],
+  "galleryBanner": {
+    "color": "#1E1E3F",
+    "theme": "dark"
+  },
+  "type": "module",
+  "main": "./dist/extension.cjs",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "activationEvents": [
+    "onWebviewPanel:jakartaee.tutorial.reader"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "jakartaee-tutorial",
+          "title": "Jakarta EE Tutorial",
+          "icon": "media/activitybar.svg"
+        }
+      ]
+    },
+    "views": {
+      "jakartaee-tutorial": [
+        {
+          "id": "jakartaee.tutorial.contents",
+          "name": "Contents",
+          "icon": "media/activitybar.svg",
+          "contextualTitle": "Jakarta EE Tutorial"
+        },
+        {
+          "id": "jakartaee.tutorial.examples",
+          "name": "Examples",
+          "icon": "media/activitybar.svg",
+          "contextualTitle": "Jakarta EE Tutorial"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "jakartaee.tutorial.open",
+        "title": "Open Tutorial",
+        "category": "Jakarta EE",
+        "icon": "$(book)"
+      },
+      {
+        "command": "jakartaee.tutorial.search",
+        "title": "Go to Tutorial Topic...",
+        "category": "Jakarta EE",
+        "icon": "$(search)"
+      },
+      {
+        "command": "jakartaee.tutorial.openPage",
+        "title": "Open Page",
+        "category": "Jakarta EE"
+      },
+      {
+        "command": "jakartaee.tutorial.openPageInBrowser",
+        "title": "Open in Browser",
+        "category": "Jakarta EE",
+        "icon": "$(link-external)"
+      },
+      {
+        "command": "jakartaee.tutorial.back",
+        "title": "Back",
+        "category": "Jakarta EE",
+        "icon": "$(arrow-left)"
+      },
+      {
+        "command": "jakartaee.tutorial.forward",
+        "title": "Forward",
+        "category": "Jakarta EE",
+        "icon": "$(arrow-right)"
+      },
+      {
+        "command": "jakartaee.tutorial.reload",
+        "title": "Reload Page",
+        "category": "Jakarta EE",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "jakartaee.tutorial.editPage",
+        "title": "Edit This Page on GitHub",
+        "category": "Jakarta EE",
+        "icon": "$(edit)"
+      },
+      {
+        "command": "jakartaee.tutorial.refreshContents",
+        "title": "Refresh Table of Contents",
+        "category": "Jakarta EE",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "jakartaee.tutorial.cloneExamples",
+        "title": "Clone Tutorial Examples...",
+        "category": "Jakarta EE",
+        "icon": "$(repo-clone)"
+      },
+      {
+        "command": "jakartaee.tutorial.locateExamples",
+        "title": "Use Existing Examples Clone...",
+        "category": "Jakarta EE",
+        "icon": "$(folder-opened)"
+      },
+      {
+        "command": "jakartaee.tutorial.openExample",
+        "title": "Open Example in New Window",
+        "category": "Jakarta EE",
+        "icon": "$(empty-window)"
+      },
+      {
+        "command": "jakartaee.tutorial.addExampleToWorkspace",
+        "title": "Add Example to Workspace",
+        "category": "Jakarta EE",
+        "icon": "$(add)"
+      },
+      {
+        "command": "jakartaee.tutorial.buildExample",
+        "title": "Build Example with Maven",
+        "category": "Jakarta EE",
+        "icon": "$(tools)"
+      },
+      {
+        "command": "jakartaee.tutorial.browseExample",
+        "title": "Browse Example on GitHub",
+        "category": "Jakarta EE",
+        "icon": "$(github)"
+      },
+      {
+        "command": "jakartaee.tutorial.checkTools",
+        "title": "Check Java and Maven Versions",
+        "category": "Jakarta EE",
+        "icon": "$(terminal)"
+      },
+      {
+        "command": "jakartaee.tutorial.createProject",
+        "title": "Create a New Jakarta EE Project (Eclipse Starter)",
+        "category": "Jakarta EE",
+        "icon": "$(rocket)"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "jakartaee.tutorial.openPage",
+          "when": "false"
+        },
+        {
+          "command": "jakartaee.tutorial.openExample",
+          "when": "false"
+        },
+        {
+          "command": "jakartaee.tutorial.addExampleToWorkspace",
+          "when": "false"
+        },
+        {
+          "command": "jakartaee.tutorial.buildExample",
+          "when": "false"
+        },
+        {
+          "command": "jakartaee.tutorial.browseExample",
+          "when": "false"
+        },
+        {
+          "command": "jakartaee.tutorial.back",
+          "when": "activeWebviewPanelId == 'jakartaee.tutorial.reader'"
+        },
+        {
+          "command": "jakartaee.tutorial.forward",
+          "when": "activeWebviewPanelId == 'jakartaee.tutorial.reader'"
+        },
+        {
+          "command": "jakartaee.tutorial.reload",
+          "when": "activeWebviewPanelId == 'jakartaee.tutorial.reader'"
+        },
+        {
+          "command": "jakartaee.tutorial.editPage",
+          "when": "activeWebviewPanelId == 'jakartaee.tutorial.reader'"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "jakartaee.tutorial.back",
+          "when": "activeWebviewPanelId == 'jakartaee.tutorial.reader'",
+          "group": "navigation@1"
+        },
+        {
+          "command": "jakartaee.tutorial.forward",
+          "when": "activeWebviewPanelId == 'jakartaee.tutorial.reader'",
+          "group": "navigation@2"
+        },
+        {
+          "command": "jakartaee.tutorial.search",
+          "when": "activeWebviewPanelId == 'jakartaee.tutorial.reader'",
+          "group": "navigation@3"
+        },
+        {
+          "command": "jakartaee.tutorial.openPageInBrowser",
+          "when": "activeWebviewPanelId == 'jakartaee.tutorial.reader'",
+          "group": "navigation@4"
+        },
+        {
+          "command": "jakartaee.tutorial.reload",
+          "when": "activeWebviewPanelId == 'jakartaee.tutorial.reader'",
+          "group": "1_reader@1"
+        },
+        {
+          "command": "jakartaee.tutorial.editPage",
+          "when": "activeWebviewPanelId == 'jakartaee.tutorial.reader'",
+          "group": "1_reader@2"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "jakartaee.tutorial.search",
+          "when": "view == jakartaee.tutorial.contents",
+          "group": "navigation@1"
+        },
+        {
+          "command": "jakartaee.tutorial.refreshContents",
+          "when": "view == jakartaee.tutorial.contents",
+          "group": "navigation@2"
+        },
+        {
+          "command": "jakartaee.tutorial.createProject",
+          "when": "view == jakartaee.tutorial.contents",
+          "group": "1_more"
+        },
+        {
+          "command": "jakartaee.tutorial.cloneExamples",
+          "when": "view == jakartaee.tutorial.examples",
+          "group": "navigation@1"
+        },
+        {
+          "command": "jakartaee.tutorial.locateExamples",
+          "when": "view == jakartaee.tutorial.examples",
+          "group": "navigation@2"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "jakartaee.tutorial.openPageInBrowser",
+          "when": "view == jakartaee.tutorial.contents && viewItem =~ /^page|^section/",
+          "group": "inline"
+        },
+        {
+          "command": "jakartaee.tutorial.openPageInBrowser",
+          "when": "view == jakartaee.tutorial.contents && viewItem =~ /^page|^section/",
+          "group": "1_open"
+        },
+        {
+          "command": "jakartaee.tutorial.openExample",
+          "when": "view == jakartaee.tutorial.examples && viewItem == example",
+          "group": "inline@1"
+        },
+        {
+          "command": "jakartaee.tutorial.browseExample",
+          "when": "view == jakartaee.tutorial.examples && viewItem == example",
+          "group": "inline@2"
+        },
+        {
+          "command": "jakartaee.tutorial.openExample",
+          "when": "view == jakartaee.tutorial.examples && viewItem == example",
+          "group": "1_open@1"
+        },
+        {
+          "command": "jakartaee.tutorial.addExampleToWorkspace",
+          "when": "view == jakartaee.tutorial.examples && viewItem == example",
+          "group": "1_open@2"
+        },
+        {
+          "command": "jakartaee.tutorial.buildExample",
+          "when": "view == jakartaee.tutorial.examples && viewItem == example",
+          "group": "2_build@1"
+        },
+        {
+          "command": "jakartaee.tutorial.browseExample",
+          "when": "view == jakartaee.tutorial.examples && viewItem == example",
+          "group": "3_remote@1"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Jakarta EE Tutorial",
+      "properties": {
+        "jakartaee.tutorial.baseUrl": {
+          "type": "string",
+          "default": "https://jakarta.ee/learn/docs/jakartaee-tutorial/current/",
+          "pattern": "^https://.+/$",
+          "patternErrorMessage": "Must be an https URL ending with '/'.",
+          "markdownDescription": "Base URL of the published tutorial. Change it to read a different version, for example `https://jakarta.ee/learn/docs/jakartaee-tutorial/9.1/`. Run **Jakarta EE: Refresh Table of Contents** after changing it."
+        },
+        "jakartaee.tutorial.openPagesIn": {
+          "type": "string",
+          "enum": [
+            "editor",
+            "browser"
+          ],
+          "enumDescriptions": [
+            "Show tutorial pages in a reader tab inside VS Code.",
+            "Open tutorial pages in your default web browser."
+          ],
+          "default": "editor",
+          "description": "Where to open tutorial pages."
+        },
+        "jakartaee.tutorial.examplesRepository": {
+          "type": "string",
+          "default": "https://github.com/eclipse-ee4j/jakartaee-examples",
+          "description": "Git repository that holds the tutorial examples."
+        },
+        "jakartaee.tutorial.examplesBranch": {
+          "type": "string",
+          "default": "main",
+          "description": "Branch of the examples repository to clone and browse."
+        },
+        "jakartaee.tutorial.examplesPath": {
+          "type": "string",
+          "default": "",
+          "scope": "machine",
+          "markdownDescription": "Local clone of the examples repository. Set automatically by **Clone Tutorial Examples** and **Use Existing Examples Clone**."
+        },
+        "jakartaee.tutorial.mavenGoals": {
+          "type": "string",
+          "default": "clean install",
+          "description": "Maven goals run by 'Build Example with Maven'."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "jakartaee.tutorial.gettingStarted",
+        "title": "Get Started with the Jakarta EE Tutorial",
+        "description": "Set up your tools, get the examples and start reading.",
+        "steps": [
+          {
+            "id": "readTutorial",
+            "title": "Open the tutorial",
+            "description": "The tutorial covers the Jakarta EE Core, Web and Platform profiles, from CDI and REST to Persistence, Security and Messaging. Read it in a tab beside your code.\n[Open Tutorial](command:jakartaee.tutorial.open)",
+            "media": {
+              "markdown": "walkthrough/read.md"
+            },
+            "completionEvents": [
+              "onCommand:jakartaee.tutorial.open",
+              "onCommand:jakartaee.tutorial.openPage"
+            ]
+          },
+          {
+            "id": "installTools",
+            "title": "Install a JDK and Maven",
+            "description": "The examples need a JDK (17 or later) and Apache Maven.\n[Check Versions](command:jakartaee.tutorial.checkTools)",
+            "media": {
+              "markdown": "walkthrough/tools.md"
+            },
+            "completionEvents": [
+              "onCommand:jakartaee.tutorial.checkTools"
+            ]
+          },
+          {
+            "id": "installRuntime",
+            "title": "Install a Jakarta EE runtime",
+            "description": "The tutorial uses Eclipse GlassFish, a compatible implementation of Jakarta EE. Any compatible runtime works for most examples.\n[Download GlassFish](https://glassfish.org/download)",
+            "media": {
+              "markdown": "walkthrough/runtime.md"
+            }
+          },
+          {
+            "id": "getExamples",
+            "title": "Get the examples",
+            "description": "Clone the examples repository, or point the extension at a clone you already have.\n[Clone Examples](command:jakartaee.tutorial.cloneExamples)\n[Use Existing Clone](command:jakartaee.tutorial.locateExamples)",
+            "media": {
+              "markdown": "walkthrough/examples.md"
+            },
+            "completionEvents": [
+              "onContext:jakartaee.tutorial.examplesCloned"
+            ]
+          },
+          {
+            "id": "findTopic",
+            "title": "Jump to any topic",
+            "description": "Search every chapter and section of the tutorial by title.\n[Go to Topic](command:jakartaee.tutorial.search)",
+            "media": {
+              "markdown": "walkthrough/search.md"
+            },
+            "completionEvents": [
+              "onCommand:jakartaee.tutorial.search"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node esbuild.mjs",
+    "watch": "node esbuild.mjs --watch",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p src/webview",
+    "test": "node --test test/*.test.ts",
+    "check": "npm run typecheck && npm test",
+    "generate-data": "node scripts/generate-data.ts",
+    "vscode:prepublish": "npm run check && node esbuild.mjs --production",
+    "package": "vsce package --no-dependencies",
+    "publish:openvsx": "ovsx publish --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "@types/vscode": "~1.90.0",
+    "@vscode/vsce": "^4.1.1",
+    "esbuild": "^0.28.2",
+    "highlight.js": "^11.12.0",
+    "node-html-parser": "^9.0.15",
+    "ovsx": "^1.4.0",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,12 @@
+# Only dist/, media/, resources/, walkthrough/ and the top level docs go into the package.
+**
+!dist/extension.cjs
+!dist/webview.js
+!media/**
+!resources/**
+!walkthrough/**
+!package.json
+!README.md
+!CHANGELOG.md
+!LICENSE.md
+!NOTICE.md

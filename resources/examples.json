@@ -1,0 +1,359 @@
+{
+  "repository": "https://github.com/eclipse-ee4j/jakartaee-examples",
+  "branch": "main",
+  "generated": "2026-12-07T10:02:52.890Z",
+  "categories": [
+    {
+      "title": "Case Studies",
+      "path": "tutorial/case-studies",
+      "examples": [
+        {
+          "name": "dukes-bookstore",
+          "path": "tutorial/case-studies/dukes-bookstore"
+        },
+        {
+          "name": "dukes-forest",
+          "path": "tutorial/case-studies/dukes-forest"
+        },
+        {
+          "name": "dukes-tutoring",
+          "path": "tutorial/case-studies/dukes-tutoring"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta Batch",
+      "path": "tutorial/batch",
+      "examples": [
+        {
+          "name": "phonebilling",
+          "path": "tutorial/batch/phonebilling"
+        },
+        {
+          "name": "webserverlog",
+          "path": "tutorial/batch/webserverlog"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta Concurrency",
+      "path": "tutorial/concurrency",
+      "examples": [
+        {
+          "name": "jobs",
+          "path": "tutorial/concurrency/jobs"
+        },
+        {
+          "name": "taskcreator",
+          "path": "tutorial/concurrency/taskcreator"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta Connectors",
+      "path": "tutorial/connectors",
+      "examples": [
+        {
+          "name": "trading",
+          "path": "tutorial/connectors/trading"
+        },
+        {
+          "name": "traffic",
+          "path": "tutorial/connectors/traffic"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta Contexts and Dependency Injection",
+      "path": "tutorial/cdi",
+      "examples": [
+        {
+          "name": "billpayment",
+          "path": "tutorial/cdi/billpayment"
+        },
+        {
+          "name": "decorators",
+          "path": "tutorial/cdi/decorators"
+        },
+        {
+          "name": "encoder",
+          "path": "tutorial/cdi/encoder"
+        },
+        {
+          "name": "guessnumber-cdi",
+          "path": "tutorial/cdi/guessnumber-cdi"
+        },
+        {
+          "name": "producerfields",
+          "path": "tutorial/cdi/producerfields"
+        },
+        {
+          "name": "producermethods",
+          "path": "tutorial/cdi/producermethods"
+        },
+        {
+          "name": "simplegreeting",
+          "path": "tutorial/cdi/simplegreeting"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta Enterprise Beans",
+      "path": "tutorial/ejb",
+      "examples": [
+        {
+          "name": "async",
+          "path": "tutorial/ejb/async"
+        },
+        {
+          "name": "cart",
+          "path": "tutorial/ejb/cart"
+        },
+        {
+          "name": "converter",
+          "path": "tutorial/ejb/converter"
+        },
+        {
+          "name": "counter",
+          "path": "tutorial/ejb/counter"
+        },
+        {
+          "name": "helloservice",
+          "path": "tutorial/ejb/helloservice"
+        },
+        {
+          "name": "interceptor",
+          "path": "tutorial/ejb/interceptor"
+        },
+        {
+          "name": "standalone",
+          "path": "tutorial/ejb/standalone"
+        },
+        {
+          "name": "timersession",
+          "path": "tutorial/ejb/timersession"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta Faces",
+      "path": "tutorial/web/faces",
+      "examples": [
+        {
+          "name": "ajaxguessnumber",
+          "path": "tutorial/web/faces/ajaxguessnumber"
+        },
+        {
+          "name": "bookmarks",
+          "path": "tutorial/web/faces/bookmarks"
+        },
+        {
+          "name": "checkout-module",
+          "path": "tutorial/web/faces/checkout-module"
+        },
+        {
+          "name": "compositecomponentexample",
+          "path": "tutorial/web/faces/compositecomponentexample"
+        },
+        {
+          "name": "guessnumber-faces",
+          "path": "tutorial/web/faces/guessnumber-faces"
+        },
+        {
+          "name": "hello-faces",
+          "path": "tutorial/web/faces/hello-faces"
+        },
+        {
+          "name": "hello1-rlc",
+          "path": "tutorial/web/faces/hello1-rlc"
+        },
+        {
+          "name": "reservation",
+          "path": "tutorial/web/faces/reservation"
+        },
+        {
+          "name": "simple-flow",
+          "path": "tutorial/web/faces/simple-flow"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta JSON Binding",
+      "path": "tutorial/web/jsonb",
+      "examples": [
+        {
+          "name": "jsonbbasics",
+          "path": "tutorial/web/jsonb/jsonbbasics"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta JSON Processing",
+      "path": "tutorial/web/jsonp",
+      "examples": [
+        {
+          "name": "jsonpmodel",
+          "path": "tutorial/web/jsonp/jsonpmodel"
+        },
+        {
+          "name": "jsonpstreaming",
+          "path": "tutorial/web/jsonp/jsonpstreaming"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta Messaging",
+      "path": "tutorial/jms",
+      "examples": [
+        {
+          "name": "clientmdbentity",
+          "path": "tutorial/jms/clientmdbentity"
+        },
+        {
+          "name": "clientsessionmdb",
+          "path": "tutorial/jms/clientsessionmdb"
+        },
+        {
+          "name": "durablesubscriptionexample",
+          "path": "tutorial/jms/durablesubscriptionexample"
+        },
+        {
+          "name": "shared",
+          "path": "tutorial/jms/shared"
+        },
+        {
+          "name": "simple",
+          "path": "tutorial/jms/simple"
+        },
+        {
+          "name": "simplemessage",
+          "path": "tutorial/jms/simplemessage"
+        },
+        {
+          "name": "transactedexample",
+          "path": "tutorial/jms/transactedexample"
+        },
+        {
+          "name": "websimplemessage",
+          "path": "tutorial/jms/websimplemessage"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta Persistence",
+      "path": "tutorial/persistence",
+      "examples": [
+        {
+          "name": "address-book",
+          "path": "tutorial/persistence/address-book"
+        },
+        {
+          "name": "order",
+          "path": "tutorial/persistence/order"
+        },
+        {
+          "name": "roster",
+          "path": "tutorial/persistence/roster"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta RESTful Web Services",
+      "path": "tutorial/jaxrs",
+      "examples": [
+        {
+          "name": "customer",
+          "path": "tutorial/jaxrs/customer"
+        },
+        {
+          "name": "hello",
+          "path": "tutorial/jaxrs/hello"
+        },
+        {
+          "name": "rsvp",
+          "path": "tutorial/jaxrs/rsvp"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta Security",
+      "path": "tutorial/security",
+      "examples": [
+        {
+          "name": "cart-secure",
+          "path": "tutorial/security/cart-secure"
+        },
+        {
+          "name": "converter-secure",
+          "path": "tutorial/security/converter-secure"
+        },
+        {
+          "name": "hello1-formauth",
+          "path": "tutorial/security/hello1-formauth"
+        },
+        {
+          "name": "hello2-basicauth",
+          "path": "tutorial/security/hello2-basicauth"
+        },
+        {
+          "name": "security-api",
+          "path": "tutorial/security/security-api"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta Servlet",
+      "path": "tutorial/web/servlet",
+      "examples": [
+        {
+          "name": "dukeetf",
+          "path": "tutorial/web/servlet/dukeetf"
+        },
+        {
+          "name": "fileupload",
+          "path": "tutorial/web/servlet/fileupload"
+        },
+        {
+          "name": "hello-servlet",
+          "path": "tutorial/web/servlet/hello-servlet"
+        },
+        {
+          "name": "mood",
+          "path": "tutorial/web/servlet/mood"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta WebSocket",
+      "path": "tutorial/web/websocket",
+      "examples": [
+        {
+          "name": "dukeetf2",
+          "path": "tutorial/web/websocket/dukeetf2"
+        },
+        {
+          "name": "websocketbot",
+          "path": "tutorial/web/websocket/websocketbot"
+        }
+      ]
+    },
+    {
+      "title": "Jakarta XML Web Services",
+      "path": "tutorial/jaxws",
+      "examples": [
+        {
+          "name": "hello-appclient",
+          "path": "tutorial/jaxws/hello-appclient"
+        },
+        {
+          "name": "hello-webclient",
+          "path": "tutorial/jaxws/hello-webclient"
+        },
+        {
+          "name": "helloservice-war",
+          "path": "tutorial/jaxws/helloservice-war"
+        }
+      ]
+    }
+  ]
+}
