@@ -9,10 +9,10 @@
   "homepage": "https://jakarta.ee/learn/docs/jakartaee-tutorial/current/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jakartaee/jakartaee-tutorial-ext.git"
+    "url": "https://github.com/ivargrimstad/jakartaee-tutorial-ext.git"
   },
   "bugs": {
-    "url": "https://github.com/jakartaee/jakartaee-tutorial-ext/issues"
+    "url": "https://github.com/ivargrimstad/jakartaee-tutorial-ext/issues"
   },
   "keywords": [
     "jakarta ee",
